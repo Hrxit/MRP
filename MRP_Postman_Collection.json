@@ -1,0 +1,61 @@
+
+{
+  "info": {
+    "name": "MRP Intermediate Integration Tests",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "Register User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/api/users/register", "host": ["http://localhost:8080"], "path": ["api", "users", "register"] },
+            "body": { "mode": "raw", "raw": "{\n  \"username\": \"testuser\",\n  \"password\": \"testpass\"\n}" }
+          }
+        },
+        {
+          "name": "Login User",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/api/users/login", "host": ["http://localhost:8080"], "path": ["api", "users", "login"] },
+            "body": { "mode": "raw", "raw": "{\n  \"username\": \"testuser\",\n  \"password\": \"testpass\"\n}" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Media",
+      "item": [
+        {
+          "name": "Create Media Entry",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "http://localhost:8080/api/media", "host": ["http://localhost:8080"], "path": ["api", "media"] },
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Inception\",\n  \"description\": \"Sci-Fi Thriller\",\n  \"mediaType\": \"movie\",\n  \"releaseYear\": 2010,\n  \"genres\": [\"sci-fi\"],\n  \"ageRestriction\": 12\n}" }
+          }
+        },
+        {
+          "name": "Get All Media",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/media", "host": ["http://localhost:8080"], "path": ["api", "media"] }
+          }
+        },
+        {
+          "name": "Get Media By ID",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "http://localhost:8080/api/media/1", "host": ["http://localhost:8080"], "path": ["api", "media", "1"] }
+          }
+        }
+      ]
+    }
+  ]
+}

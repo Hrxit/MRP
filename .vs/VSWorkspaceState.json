@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\test",
+    "\\test\\MRP",
+    "\\test\\MRP\\Models",
+    "\\test\\MRP\\Services"
+  ],
+  "SelectedNode": "\\test\\MRP\\EndpointEntry.cs",
+  "PreviewInSolutionExplorer": false
+}
