@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: mrp_postgres
+    environment:
+      POSTGRES_DB: mrp
+      POSTGRES_USER: mrpuser
+      POSTGRES_PASSWORD: mrppassword
+    ports:
+      - "5432:5432"
